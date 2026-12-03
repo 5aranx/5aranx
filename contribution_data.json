@@ -1,6 +1,6 @@
 {
  "total": 378,
- "current_streak": 20,
+ "current_streak": 0,
  "longest_streak": 20,
  "longest": {
   "days": 20,
@@ -80,8 +80,8 @@
    "c": [
     null,
     null,
-    0,
-    0,
+    null,
+    null,
     0,
     0,
     0
@@ -705,8 +705,8 @@
     5,
     27,
     17,
-    null,
-    null,
+    0,
+    0,
     null,
     null
    ]
