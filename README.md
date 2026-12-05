@@ -34,11 +34,11 @@
 
 <img src="cards/how.svg?v=e8339651a3" width="100%" alt="How I work: authorised scope only, ask what the attacker gets, say what is private, write it up." />
 
-<img src="cards/details.svg?v=846e322eb0" width="100%" alt="GitHub summary: 104 contributions in the last year, public repo count, join date and location, with a daily contribution curve." />
+<img src="cards/details.svg?v=e3ec93166e" width="100%" alt="GitHub summary: 104 contributions in the last year, public repo count, join date and location, with a daily contribution curve." />
 
-<img src="cards/streak.svg?v=4091dafd45" width="100%" alt="Streaks: total contributions since joining, current streak and longest streak in the last 12 months." />
+<img src="cards/streak.svg?v=80d2d17b78" width="100%" alt="Streaks: total contributions since joining, current streak and longest streak in the last 12 months." />
 
-<img src="cards/graph.svg?v=bef914dbaa" width="100%" alt="GitHub contribution graph for the last year." />
+<img src="cards/graph.svg?v=7ab0623070" width="100%" alt="GitHub contribution graph for the last year." />
 
 <img src="cards/priorities.svg?v=8a0bcdc301" width="100%" alt="2026 priorities: a measurement-backed PUF write-up, sanitised Drax findings, more blue-team detection work, upstream contributions." />
 
