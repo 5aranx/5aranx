@@ -1,16 +1,16 @@
 {
- "total": 388,
- "current_streak": 2,
+ "total": 552,
+ "current_streak": 4,
  "longest_streak": 20,
  "longest": {
   "days": 20,
   "from": "2026-11-12",
   "to": "2026-12-01"
  },
- "active_days": 57,
+ "active_days": 59,
  "busiest": {
-  "date": "2026-11-15",
-  "count": 44
+  "date": "2026-12-06",
+  "count": 163
  },
  "months": [
   {
@@ -71,22 +71,10 @@
   {
    "key": "2026-12",
    "label": "Dec",
-   "count": 26
+   "count": 190
   }
  ],
  "grid": [
-  {
-   "s": "2025-11-30",
-   "c": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    0
-   ]
-  },
   {
    "s": "2025-12-07",
    "c": [
@@ -708,18 +696,30 @@
     0,
     2,
     4,
-    0
+    1
+   ]
+  },
+  {
+   "s": "2026-12-06",
+   "c": [
+    163,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   }
  ],
  "account": {
   "name": "Saransh Singh (Splo1t)",
   "joined": "2023-10-24",
-  "public_repos": 20,
+  "public_repos": 21,
   "location": "India"
  },
  "all_time": {
-  "total": 433,
+  "total": 597,
   "since": "2023-10-24"
  },
  "repos": {
