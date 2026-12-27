@@ -1,13 +1,13 @@
 {
- "total": 11100,
+ "total": 11083,
  "current_streak": 5,
- "longest_streak": 352,
+ "longest_streak": 351,
  "longest": {
-  "days": 352,
-  "from": "2025-12-27",
+  "days": 351,
+  "from": "2025-12-28",
   "to": "2026-12-13"
  },
- "active_days": 361,
+ "active_days": 360,
  "busiest": {
   "date": "2026-12-06",
   "count": 182
@@ -75,18 +75,6 @@
   }
  ],
  "grid": [
-  {
-   "s": "2025-12-21",
-   "c": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    17
-   ]
-  },
   {
    "s": "2025-12-28",
    "c": [
@@ -709,6 +697,18 @@
     3,
     2,
     1
+   ]
+  },
+  {
+   "s": "2026-12-27",
+   "c": [
+    0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   }
  ],
