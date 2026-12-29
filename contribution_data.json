@@ -1,13 +1,13 @@
 {
- "total": 11086,
+ "total": 11076,
  "current_streak": 7,
- "longest_streak": 350,
+ "longest_streak": 349,
  "longest": {
-  "days": 350,
-  "from": "2025-12-29",
+  "days": 349,
+  "from": "2025-12-30",
   "to": "2026-12-13"
  },
- "active_days": 361,
+ "active_days": 360,
  "busiest": {
   "date": "2026-12-06",
   "count": 182
@@ -71,7 +71,7 @@
   {
    "key": "2026-12",
    "label": "Dec",
-   "count": 698
+   "count": 703
   }
  ],
  "grid": [
@@ -79,7 +79,7 @@
    "s": "2025-12-28",
    "c": [
     null,
-    15,
+    null,
     11,
     33,
     46,
@@ -702,9 +702,9 @@
   {
    "s": "2026-12-27",
    "c": [
-    18,
-    2,
-    null,
+    19,
+    6,
+    0,
     null,
     null,
     null,
@@ -719,7 +719,7 @@
   "location": "India"
  },
  "all_time": {
-  "total": 11180,
+  "total": 11185,
   "since": "2023-10-24"
  },
  "repos": {
