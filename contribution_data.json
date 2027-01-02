@@ -1,13 +1,13 @@
 {
- "total": 11009,
- "current_streak": 10,
- "longest_streak": 346,
+ "total": 10965,
+ "current_streak": 0,
+ "longest_streak": 345,
  "longest": {
-  "days": 346,
-  "from": "2026-01-02",
+  "days": 345,
+  "from": "2026-01-03",
   "to": "2026-12-13"
  },
- "active_days": 360,
+ "active_days": 359,
  "busiest": {
   "date": "2026-12-06",
   "count": 182
@@ -83,7 +83,7 @@
     null,
     null,
     null,
-    44,
+    null,
     25
    ]
   },
@@ -708,7 +708,7 @@
     6,
     11,
     0,
-    null
+    0
    ]
   }
  ],
